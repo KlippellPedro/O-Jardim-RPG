@@ -63,3 +63,17 @@ docs/players/_html/
 docs/livro/_html/
 docs/mestre/_html/
 docs/cartoes/_html/
+
+
+# Configurações locais de assistentes de IA
+.claude/
+CLAUDE.md
+AGENTS.md
+.antigravityrules
+.cursor/
+.cursorrules
+GEMINI.md
+.github/muse-instructions.md
+.aider.conf.yml
+.continue/
+.windsurfrules
