@@ -2,6 +2,10 @@
 
 Monorepositório da plataforma web, bots e dados oficiais de O Jardim RPG.
 
+**Demo ao vivo:** [jardim-rpg.discloud.app](https://jardim-rpg.discloud.app)
+
+![Tela de login de O Jardim RPG](docs/screenshots/login.png)
+
 ## Onde mexer
 
 | Pasta | Responsabilidade |
